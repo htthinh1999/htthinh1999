@@ -1,0 +1,348 @@
+{
+  "generatedAt": "2026-12-04T23:58:46.057Z",
+  "login": "htthinh1999",
+  "name": "Huỳnh Tấn Thịnh",
+  "memberSince": 2019,
+  "year": 2026,
+  "contributions": {
+    "thisYear": 1164,
+    "allTime": 5079,
+    "commitsThisYear": 983,
+    "pullRequestsThisYear": 160,
+    "reviewsThisYear": 2
+  },
+  "streaks": {
+    "current": {
+      "length": 0,
+      "start": null,
+      "end": null
+    },
+    "longest": {
+      "length": 23,
+      "start": "2022-07-03",
+      "end": "2022-07-25"
+    }
+  },
+  "totals": {
+    "pullRequests": 662,
+    "issues": 48,
+    "followers": 15,
+    "stars": 59,
+    "publicRepos": 56,
+    "privateRepos": 45
+  },
+  "languages": {
+    "repoCount": 72,
+    "items": [
+      {
+        "name": "C#",
+        "color": "#7355dd",
+        "percent": 41.66934653849454
+      },
+      {
+        "name": "JavaScript",
+        "color": "#f1e05a",
+        "percent": 17.581802975917928
+      },
+      {
+        "name": "Rust",
+        "color": "#dea584",
+        "percent": 6.714441741159076
+      },
+      {
+        "name": "C",
+        "color": "#555555",
+        "percent": 6.507312008352693
+      },
+      {
+        "name": "Java",
+        "color": "#b07219",
+        "percent": 4.3421294348248205
+      },
+      {
+        "name": "Shell",
+        "color": "#89e051",
+        "percent": 3.28773179301865
+      },
+      {
+        "name": "Objective-C",
+        "color": "#438eff",
+        "percent": 2.7390434575667197
+      },
+      {
+        "name": "Other",
+        "color": null,
+        "percent": 17.158192050665548
+      }
+    ]
+  },
+  "rhythm": {
+    "total": 2681,
+    "timeZone": "Asia/Ho_Chi_Minh",
+    "utcOffset": "UTC+7",
+    "punch": [
+      [
+        29,
+        22,
+        8,
+        1,
+        3,
+        0,
+        1,
+        3,
+        9,
+        17,
+        19,
+        21,
+        21,
+        21,
+        25,
+        25,
+        20,
+        21,
+        3,
+        5,
+        29,
+        28,
+        41,
+        39
+      ],
+      [
+        13,
+        7,
+        0,
+        2,
+        2,
+        0,
+        1,
+        5,
+        2,
+        13,
+        16,
+        7,
+        24,
+        37,
+        16,
+        12,
+        5,
+        13,
+        12,
+        14,
+        14,
+        34,
+        31,
+        38
+      ],
+      [
+        19,
+        3,
+        2,
+        0,
+        0,
+        0,
+        0,
+        9,
+        14,
+        15,
+        6,
+        15,
+        32,
+        37,
+        8,
+        20,
+        36,
+        25,
+        20,
+        6,
+        25,
+        32,
+        28,
+        27
+      ],
+      [
+        24,
+        15,
+        8,
+        3,
+        0,
+        1,
+        5,
+        10,
+        7,
+        1,
+        10,
+        7,
+        16,
+        28,
+        15,
+        14,
+        14,
+        11,
+        4,
+        8,
+        18,
+        15,
+        17,
+        25
+      ],
+      [
+        12,
+        15,
+        2,
+        1,
+        2,
+        1,
+        0,
+        5,
+        14,
+        19,
+        20,
+        7,
+        12,
+        38,
+        20,
+        18,
+        16,
+        20,
+        6,
+        8,
+        14,
+        23,
+        34,
+        29
+      ],
+      [
+        14,
+        14,
+        8,
+        1,
+        0,
+        0,
+        1,
+        11,
+        17,
+        20,
+        25,
+        28,
+        14,
+        13,
+        28,
+        33,
+        30,
+        30,
+        19,
+        7,
+        18,
+        18,
+        51,
+        29
+      ],
+      [
+        15,
+        13,
+        5,
+        1,
+        0,
+        0,
+        1,
+        3,
+        34,
+        41,
+        46,
+        74,
+        32,
+        19,
+        23,
+        29,
+        32,
+        33,
+        25,
+        6,
+        18,
+        27,
+        29,
+        26
+      ]
+    ],
+    "byWeekday": [
+      411,
+      318,
+      379,
+      276,
+      336,
+      429,
+      532
+    ],
+    "byHour": [
+      126,
+      89,
+      33,
+      9,
+      7,
+      2,
+      9,
+      46,
+      97,
+      126,
+      142,
+      159,
+      151,
+      193,
+      135,
+      151,
+      153,
+      153,
+      89,
+      54,
+      136,
+      177,
+      231,
+      213
+    ],
+    "periods": [
+      {
+        "key": "morning",
+        "label": "Morning",
+        "from": 6,
+        "to": 12,
+        "count": 579,
+        "percent": 21.596419246549793
+      },
+      {
+        "key": "daytime",
+        "label": "Daytime",
+        "from": 12,
+        "to": 18,
+        "count": 936,
+        "percent": 34.91234613950019
+      },
+      {
+        "key": "evening",
+        "label": "Evening",
+        "from": 18,
+        "to": 24,
+        "count": 900,
+        "percent": 33.56956359567326
+      },
+      {
+        "key": "night",
+        "label": "Night",
+        "from": 0,
+        "to": 6,
+        "count": 266,
+        "percent": 9.921671018276761
+      }
+    ],
+    "persona": {
+      "key": "early-bird",
+      "label": "Early bird",
+      "detail": "56.5% of commits land before 6 pm"
+    },
+    "peakDay": {
+      "index": 6,
+      "name": "Sunday",
+      "percent": 19.843342036553523
+    },
+    "peakHour": 22
+  }
+}
